@@ -1,0 +1,247 @@
+ :root {
+     --accent: #b08a4f;
+
+     --dark: #0f1724;
+     --muted: #8a8f98;
+     --bg: #f7f6f4;
+     --card: #ffffff;
+     --glass: rgba(255, 255, 255, 0.65);
+     --shadow: 0 6px 20px rgba(15, 17, 36, 0.12);
+     --radius: 16px;
+ }
+
+ * {
+     box-sizing: border-box
+ }
+
+ body {
+
+     font-family: Montserrat, system-ui, Arial;
+     margin: 0;
+     background: linear-gradient(180deg, #cdba89 0%, #f0efe8 100%);
+     color: var(--dark);
+     -webkit-font-smoothing: antialiased
+ }
+
+ header {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 20px 40px;
+     backdrop-filter: blur(6px);
+     position: sticky;
+     top: 0;
+     z-index: 20
+ }
+
+ .logo {
+     display: flex;
+     align-items: center;
+     gap: 12px
+ }
+
+ .logo img {
+     height: 52px;
+     width: auto;
+     border-radius: 8px;
+     object-fit: contain
+ }
+
+ .brand {
+     font-family: 'Playfair Display', serif;
+     font-size: 20px;
+     font-weight: 700;
+     color: var(--dark)
+ }
+
+ nav a {
+     margin-left: 18px;
+     text-decoration: none;
+     color: var(--dark);
+     font-weight: 600
+ }
+
+ .hero {
+     display: grid;
+     grid-template-columns: 1fr 420px;
+     gap: 40px;
+     padding: 60px 40px;
+     align-items: center
+ }
+
+ .hero-left h1 {
+     font-family: 'Playfair Display', serif;
+     font-size: 44px;
+     margin: 0 0 12px
+ }
+
+ .hero-left p {
+     color: var(--muted);
+     margin: 0 0 20px
+ }
+
+ .cta {
+     display: inline-block;
+     padding: 12px 20px;
+     border-radius: 12px;
+     background: var(--dark);
+     color: #fff;
+     text-decoration: none;
+     font-weight: 700
+ }
+
+ .hero-right {
+     background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.75));
+     padding: 22px;
+     border-radius: 18px;
+     box-shadow: var(--shadow)
+ }
+
+
+ .form-row {
+     display: flex;
+     gap: 12px
+ }
+
+ .form-row .field {
+     flex: 1
+ }
+
+ label {
+     display: block;
+     font-size: 13px;
+     margin-bottom: 6px;
+     color: var(--muted)
+ }
+
+ input,
+ select {
+     width: 100%;
+     padding: 10px 12px;
+     border-radius: 10px;
+     border: 1px solid #e6e6e6;
+     background: var(--card);
+     font-size: 15px
+ }
+
+ .btn-book {
+     display: inline-block;
+     margin-top: 12px;
+     padding: 12px 18px;
+     border-radius: 12px;
+     background: var(--accent);
+     color: #fff;
+     font-weight: 700;
+     border: none;
+     cursor: pointer
+ }
+
+
+ .menu {
+     padding: 40px;
+     background: linear-gradient(180deg, #fff 0%, #fbfaf8 100%)
+ }
+
+ .menu-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+     gap: 18px
+ }
+
+ .dish {
+     background: var(--card);
+     padding: 16px;
+     border-radius: 14px;
+     box-shadow: var(--shadow)
+ }
+
+ .dish h4 {
+     margin: 0 0 8px
+ }
+
+ .price {
+     font-weight: 700;
+     color: var(--accent)
+ }
+
+ section {
+     padding: 24px 40px
+ }
+
+
+ .container {
+     max-width: 1150px;
+     margin: 0 auto
+ }
+
+ footer {
+     padding: 28px 40px;
+     background: #fff;
+     border-top: 1px solid #eee;
+     margin-top: 30px
+ }
+
+
+ .modal {
+     position: fixed;
+     inset: 0;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: rgba(8, 10, 15, 0.45);
+     z-index: 60;
+     opacity: 0;
+     pointer-events: none;
+     transition: all .18s
+ }
+
+ .modal.show {
+     opacity: 1;
+     pointer-events: auto
+ }
+
+ .modal-card {
+     background: var(--card);
+     padding: 22px;
+     border-radius: 14px;
+     min-width: 320px;
+     max-width: 520px;
+     box-shadow: var(--shadow)
+ }
+
+ @media (max-width:900px) {
+     .hero {
+         grid-template-columns: 1fr;
+         padding: 40px 18px
+     }
+
+     header {
+         padding: 14px 18px
+     }
+
+     nav {
+         display: none
+     }
+ }
+
+ .highlight {
+     color: var(--accent)
+ }
+
+ .muted {
+     color: var(--muted)
+ }
+
+
+ .success-icon {
+     width: 72px;
+     height: 72px;
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: linear-gradient(180deg, var(--accent), #8f6f47);
+     color: white;
+     font-size: 28px;
+     margin: 0 auto 12px
+ }
